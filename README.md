@@ -9,8 +9,6 @@ in English, French and Italian.
 ![The dragon of Smeralda](docs/screenshot2.jpg)
 ![Rome](docs/screenshot3.jpg)
 
-*[Leggi in italiano](#in-italiano)*
-
 ## The story
 
 The Giant Brain has been defeated and the Earth is safe, but some of the humans abducted by the Brain Aliens never came home.
@@ -106,18 +104,3 @@ weapons, scenes, graphics and logo. Music, sounds and part of the graphics and c
 Libraries keep their own licenses: SDL (zlib), Pomme (see `extern/Pomme`), PL_MPEG (MIT, `src/Headers/pl_mpeg.h`).
 
 Otto Matic is a trademark of Pangea Software, Inc. © 2001 Pangea Software, Inc. This is a fan project, not made or endorsed by Pangea Software.
-
-## In italiano
-
-**Otto Matic 2** è un seguito gratuito, creato da un appassionato, di Otto Matic (Pangea Software, 2001): dieci nuovi livelli per Windows
-e Mac. La lingua si cambia nelle impostazioni.
-
-**La storia:** il Cervello Gigante è stato sconfitto, ma alcuni degli umani rapiti non sono mai tornati a casa. Otto li cerca sui pianeti
-laboratorio degli alieni e scopre che il Cervello Gigante aveva un figlio, in cerca di vendetta. Il viaggio finisce a Roma.
-
-**Giocare:** scarica lo zip dalla sezione *Releases*, se presente. Su Windows apri `OttoMatic2.exe` (se compare SmartScreen: *Ulteriori
-informazioni → Esegui comunque*). Su Mac apri `Otto Matic 2.app`; se macOS lo blocca, vai in *Impostazioni di Sistema → Privacy e
-sicurezza → Apri comunque*.
-
-**Compilare:** su Windows servono Visual Studio (con *Sviluppo di applicazioni desktop con C++*) e Python 3; su Mac servono Xcode e CMake.
-Poi, dalla cartella del gioco, `python build.py` (su Mac `python3 build.py`). Il gioco compare in `build/Release`. Tutto il resto è già incluso.
