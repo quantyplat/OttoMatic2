@@ -1,0 +1,10 @@
+@GAME_FULL_NAME@ - version @GAME_VERSION@
+
+A free, fan-made sequel to Otto Matic (Pangea Software, 2001), by Giambattista Albora.
+Based on the version for modern computers by Iliyas Jorio: https://github.com/jorio/ottomatic
+
+Distributed under the CC BY-NC-SA 4.0 license (see License.txt): not for commercial purposes.
+Otto Matic is a trademark of Pangea Software, Inc. This game is not made or endorsed by Pangea Software.
+
+Mac: if macOS refuses to open the game, go to System Settings, Privacy & Security, and choose Open Anyway.
+Windows: if SmartScreen stops the game, choose More info, then Run anyway. Keep the exe together with Data and SDL3.dll.

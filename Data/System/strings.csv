@@ -1,0 +1,346 @@
+English,Français,Deutsch,Español,Italiano,Svenska
+Play Game,Nouvelle partie,Spiel starten,Nueva partida,Nuova partita,Nytt spel
+Load Saved Game,Charger une partie,Spiel laden,Cargar una partida,Carica una partita,Ladda spel
+Help,Aide,Hilfe,Ayuda,Aiuto,Hjälp
+Quit,Quitter,Beenden,Salir,Esci,Avsluta
+Credits,Crédits,Credits,Créditos,Crediti,Krediter
+High Scores,Meilleurs scores,High Scores,High scores,Punteggi migliori,Topplistan
+Settings,Options,Einstellungen,Ajustes,Impostazioni,Inställningar
+Resume game,Reprendre,Spiel fortsetzen,Reanudar el juego,Riprendi,Återuppta spelet
+Retire game,Abandonner,Spiel abbrechen,Retirarse,Abbandona,Dra dig ur spelet
+Quit application,Quitter,Programm beenden,Cerrar el juego,Esci dal programma,Avsluta programmet
+Save game,Enregistrer la partie,Spiel speichern,Guardar el juego,Salva la partita,Spara spelet
+Continue without saving,Continuer sans enregistrer,Fortfahren,Continuar,Continua senza salvare,Fortsätta
+Level,Niveau,Level,Level,Livello,Bana
+Score,Score,Score,Score,Punteggio,Poäng
+EMPTY----------,[Vide],LEER-----------,,Vuoto,
+Jan.,janv.,Jan,enero,genn.,jan.
+Feb.,févr.,Feb,feb.,febb.,febr.
+Mar.,mars,Mar,marzo,mar.,mars
+Apr.,avr.,Apr,abr.,apr.,april
+May,mai,Mai,mayo,magg.,maj
+June,juin,Jun,jun.,giu.,juni
+July,juil.,Jul,jul.,lug.,juli
+Aug.,août,Aug,agosto,ago.,aug.
+Sept.,sept.,Sep,set.,sett.,sept.
+Oct.,oct.,Okt,oct.,ott.,okt.
+Nov.,nov.,Nov,nov.,nov.,nov.
+Dec.,déc.,Dez,dic.,dic.,dec.
+Level Cheat,Choisir un niveau,,,Scegli un livello,
+Planet Earth: The Bentley Farm,Planète Terre: La ferme des Bentley,,,Pianeta Terra: Fattoria di Bentley,
+Planet Snoth: Area J-3110,Planète Snoth: Zone J-3110,,,Pianeta Snoth: Area J-3110,
+Planet Snoth: Slime Boss,Planète Snoth: Le boss visqueux,,,Pianeta Snoth: Boss viscido,
+Planet Knarr: Yoth City Ruins,Planète Knarr: Ruines de Yoth City,,,Pianeta Knarr: Rovine della città di Yoth,
+Planet Rennie: Cloud 9,Planète Rennie: Le 7ème ciel,,,Pianeta Rennie: Settimo cielo,
+Planet Sulak: The South Jungle,Planète Sulak: La jungle méridionale,,,Pianeta Sulak: Giungla meridionale,
+Planet Sulak: Pitcher Plant Boss,Planète Sulak: La plante carnivore,,,Pianeta Sulak: Boss pianta carnivora,
+Planet Deniz: Valley of Fire and Ice,Planète Deniz: La vallée de feu et de glace,,,Pianeta Deniz: Valle del fuoco e del ghiaccio,
+Planet Shebanek: POW Camp,Planète Shebanek: Le camp de prisonniers,,,Pianeta Shebanek: Campo dei prigionieri,
+Planet X: The Giant Brain,Planète X: Le cerveau géant,,,Pianeta X: Cervello gigante,
+Zaffira: The Hovering Peaks,Zaffira: Les pics suspendus,,,Zaffira: Le vette sospese,
+Rubina: The Abandoned Lab,Rubina: Le labo abandonné,,,Rubina: Il laboratorio abbandonato,
+Smeralda: The Emerald Fields,Smeralda: Les champs d’émeraude,,,Smeralda: I campi di smeraldo,
+Ambra: The Shattered Planet,Ambra: La planète brisée,,,Ambra: Il pianeta in frantumi,
+Opale: The Endless Maze,Opale: Le labyrinthe sans fin,,,Opale: Il labirinto infinito,
+The Son's Ship,Le vaisseau du Fils,,,L'astronave del Figlio,
+Opale: The Crystal Storm,Opale: La tempête de cristal,,,Opale: La tempesta di cristallo,
+Opale: The Throne Hall,Opale: La salle du trône,,,Opale: La sala del trono,
+The Space-Time Tunnel,Le tunnel spatio-temporel,,El túnel espacio-temporal,Il tunnel spazio-temporale,
+The Earth: Rome,La Terre: Rome,,La Tierra: Roma,La Terra: Roma,
+Warp to item,Aller à l’objet,,,Teletrasportati in un luogo,
+Press [#] to knock open powerup pods,Ouvre la capsule avec [#],"Drücke [#], um Powerup-Behälter zu öffnen",Presione [#] para golpar los powerup pods,Premi [#] per spaccare i bozzoli di ricarica,Öppna upp bonusgömmor genom att trycka på [#]
+"To pick up a powerup, press [#]",Ramasse le bonus avec [#],"Drücke [#], um ein Powerup aufzuheben","Para recoger un powerup, presione [#]",Premi [#] raccogliere una ricarica,Ta upp bonusar genom att trycka på [#]
+Activate your jump-jet by pressing [#] twice,"Pour te propulser, appuie deux fois sur [#]","Zweimal [#] drücken, um das Jetpack zu aktivieren",Active su jump-jet presionando [#] dos veces,Premi due volte [#] per attivare il salto-jet,Aktivera jethopp genom att trycka två gånger på [#]
+Smash through gates by using your jump-jet,Propulse-toi à travers la barrière,"Rasen Sie durch Sperren, indem Sie das Jetpack einsetzen",Navegue a través de las puertas utilizando el jump-jet,Sfonda i cancelli usando il salto-jet,Använd jethopp för att krascha genom dörrar
+You need green atoms to use your jump-jet,Trouve des atomes verts pour te propulser,Für die Verwendung des Jetpacks benötigen Sie grüne Atome,Necesitará jumpjet atoms verdes para utilizar su jump-jet,Hai bisogno degli atomi verdi per usare il salto-jet,Du behöver gröna jethoppsatomer för att använda jethopp
+Red atoms give you health,Les atomes rouges régénèrent ta santé,Rote Atome bringen Lebensenergie,Los atoms rojos le otorgan salud,Gli atomi rossi offrono forza,Av röda atomer får du hälsa
+Green atoms give you jump-jet fuel,Les atomes verts rechargent ton saut propulsé,Grüne Atome bringen Jetpack-Treibstoff,Los atoms verdes le otorgan combustible para su jump-jet,Gli atomi verdi offrono carburante per il salto-jet,Gröna atomer ger dig jethoppsbränsle
+Blue atoms are rocket fuel for your space ship,Les atomes bleus sont du carburant pour ta fusée,Blaue Atome sind Raketen-Treibstoff für Ihr Raumschiff,Los atoms azules le otorgan combustible para su nave,Gli atomi blu sono carburante per la tua astronave,Blå atomer är raketbränsle till ditt rymdskepp
+Enter the rocket by walking to the ramp,Marche vers la rampe et monte dans la fusée,"Betreten Sie die Rakete, indem Sie auf die Rampe laufen",Para ingresar a la nave camine sobre la rampa,Cammina sulla rampa per entrare nel razzo,Gå in i skeppet genom att gå fram till rampen
+Rescue the humans by touching them,Touche un humain pour le sauver,"Retten Sie die Menschen, indem Sie diese berühren",Rescate a los humanos con sólo tocarlos,Tocca un umano per salvarlo,Rädda människor genom att nudda dem
+Touch the checkpoint to activate it,Touche le point de contrôle pour l’activer,"Berühren Sie den Kontrollpunkt, um ihn zu aktivieren",Toque los puntos de verificación para activarlos,Tocca un checkpoint per attivarlo,Rör kontrollstationerna för att aktivera dem
+Come back here when you have rescued some humans,Reviens ici lorsque tu auras sauvé quelques humains,"Kommen Sie hierher zurück, wenn Sie Menschen gerettet haben",Regrese a este sitio cuando haya rescatado humanos,Ritorna qui dopo avere salvato degli umani,Gå tillbaka hit när du räddat några människor
+Press [#] to let go of the magnet,"Pour lâcher l’aimant, appuie sur [#]","Drücke [#], um den Magnet loszulassen",Presione [#] para salir del magneto,Premi [#] per lasciar andare il magnete,Tryck på [#] för att släppa magneten
+Beam up the humans with the white beam,Envoie un rayon blanc sur les humains,Beamen Sie die Menschen mit dem weißen Strahl hoch,Levante a los humanos con la barra blanca,Illumina gli umani con il raggio bianco,Teleportera människor med den vita strålen
+Each rescued human gives you rocket fuel,Chaque humain sauvé te donne du carburant de fusée,Jeder gerettete Mensch bringt Ihnen Raketen-Treibstoff,Cada humano rescatado le otorga más combustible,Ogni umano salvato rappresenta carburante per il razzo,Varje människa du räddar ger dig raketbränsle
+"The saucer is full, take the humans to the rocket ship","La soucoupe est pleine, dépose les humains à la fusée","Die Untertasse ist voll, bringe die Menschen zum Raumschiff","El plato volador está lleno, lleve a los humanos a la nave","Il disco volante è pieno, conduci gli umani sul razzo","Tefatet är fullt, för människorna till rymdskeppet"
+Rocket is now fueled.  Press [#] when ready to leave,Le plein est achevé. Appuie sur [#] pour repartir,Rakete ist nun betankt. Zum abfliegen [#] drücken,La nave tiene combustible. Presione [#] cuando esté listo para partir,Il razzo è ora rifornito di carburante. Premi [#] quando sei pronto per partire,Rymdskeppet är tankat. Tryck på [#] när du vill åka
+You don’t have enough fuel to leave yet,Pas assez de carburant pour partir,Sie haben nicht genug Treibstoff um schon fortzufliegen,No tiene suficiente combustible para partir,Non hai sufficiente carburante per partire,Än har du inte tillräckligt med bränsle för att åka i väg
+Frozen slime balls can be picked up and used as powerups,Les boules gluantes congelées sont des bonus à ramasser,Gefrorene Bälle können als Powerups verwendet werden,Las pelotas congeladas pueden utilizarse como powerups,Raccogli e usa come ricariche le sfere di viscidume ghiacciato,Frusna slembollar kan plockas upp och användas som bonusar
+Mechanical devices here need electricity,Ce dispositif mécanique a besoin d’électricité,Diese mechanischen Einrichtungen benötigen Strom,Los dispositivos eléctricos necesitan electricidad en este sitio,I dispositivi meccanici hanno bisogno di elettricità,De mekaniska apparaterna här behöver el för att fungera
+Door cannot be activated from this side,La porte ne s’ouvre pas de ce côté,Die Tür kann von dieser Seite aus nicht aktiviert werden,La puerta no puede activarse desde este lugar,Impossibile attivare la porta da questo lato,Dörren kan inte aktiveras från detta hållet
+Press [#] to climb into the cannon,Grimpe dans le canon avec [#],"Drücke [#], um in die Kanone zu klettern",Presione [#] para entrar en el cañón,Premi [#] per entrare nel cannone,Tryck på [#] för att gå in i kanonen
+When four-legged aliens leap: get away! They explode on landing.,Quand un alien à quatre pattes saute: éloignez-vous! Il explose en retombant.,,,Quando l'alieno a quattro zampe salta: allontanati! Esplode quando atterra.,
+Winged aliens! Shoot them down: then move aside when they swoop.,Des aliens ailés! Abattez-les et esquivez leurs piqués.,,,Alieni alati! Abbattili e spostati quando scendono in picchiata.,
+Fifteen aliens in formation! Defeat them all to reach the rocket.,Quinze aliens en formation! Éliminez-les tous pour partir.,,,Quindici alieni in formazione! Sconfiggili tutti per poter ripartire.,
+Squad defeated! Fill your fuel tank and get to the rocket.,Escouade vaincue! Faites le plein et rejoignez la fusée.,,,Squadra sconfitta! Fai il pieno di carburante e corri al razzo.,
+Boomerang! Choose it with [#]: one throw hits every enemy in its path.,Boomerang! Choisissez-le avec [#]: un seul lancer touche tous les ennemis sur sa route.,,,Boomerang! Sceglilo con [#]: un solo lancio colpisce tutti i nemici sul percorso.,
+The boomerang broke! Look for another one in the powerup pods.,Le boomerang s’est brisé! Cherchez-en un autre dans les capsules.,,,Il boomerang si è rotto! Cercane un altro nei bozzoli di ricarica.,
+"The door is stuck. Break it down with your fists [#], your weapon or a jump-jet.","La porte est bloquée. Enfoncez-la avec vos poings [#], votre arme ou le jump-jet.",,,"La porta è bloccata. Sfondala con i pugni [#], con l'arma o con il jump-jet.",
+Look out! Emeralds are rolling down the mountain: dodge them or shoot them.,Attention! Des émeraudes dévalent la montagne: esquivez-les ou tirez dessus.,,,Attento! Dalla montagna rotolano smeraldi: schivali o sparagli.,
+Emerald bombs! Choose them with [#]: they blow up everything nearby.,Bombes émeraude! Choisissez-les avec [#]: elles font sauter tout ce qui est proche.,,,Bombe di smeraldo! Sceglile con [#]: esplodono e colpiscono tutti i vicini.,
+Muscle aliens! They are twice as tough: and they punch if you get close.,Des aliens musclés! Deux fois plus résistants: et ils cognent de près.,,,Alieni muscolosi! Sono due volte più forti e da vicino danno pugni.,
+The dragon guards the way to the rocket. Run around his green ray!,Le dragon garde le chemin de la fusée. Courez autour de son rayon vert!,,,Il drago sorveglia la strada per il razzo. Corri di lato per evitare il raggio verde!,
+The dragon is defeated and the emerald wall is broken: get to the rocket!,Le dragon est vaincu et le mur d’émeraude est brisé: rejoignez la fusée!,,,Il drago è sconfitto e il muro di smeraldo è crollato: corri al razzo!,
+Caterpillars under the ground! Never run straight: zigzag!,Des chenilles sous terre! Ne courez jamais tout droit: zigzaguez!,,,Bruchi sotto terra! Non correre mai dritto: vai a zigzag!,
+Meteor shower! Keep away from the glowing rings.,Pluie de météorites! Restez loin des cercles lumineux.,,,Pioggia di meteoriti! Stai lontano dai cerchi luminosi.,
+"Some rocks are alive! Break them, then beware of the small ones!","Des rochers sont vivants! Brisez-les, puis attention aux petits!",,,"Alcuni massi sono vivi! Rompili, poi attento a quelli piccoli!",
+The barrier is closed. Touch the button to open a gap.,La barrière est fermée. Touchez le bouton pour ouvrir un passage.,,,La barriera è chiusa. Tocca il pulsante per aprire un varco.,
+A gap has opened in the barrier: head for the orange light!,Un passage s'est ouvert: allez vers la lumière orange!,,,Si è aperto un varco: raggiungi la luce arancione!,
+Find and eliminate all 20 brain aliens in the laboratory!,Trouve et élimine les 20 aliens cerveaux du laboratoire!,,,Trova ed elimina tutti i 20 alieni cervello del laboratorio!,
+The way out is open. Step into the beam of light!,La sortie est ouverte. Entre dans le rayon de lumière!,,,L'uscita è aperta. Entra nel raggio di luce!,
+The door is open... but he has seen you!,La porte est ouverte... mais il t'a vu!,,,La porta è aperta... ma ti ha visto!,
+Ring gun: hold [#] to shoot a burst of rings,Pistolet à anneaux: garde [#] pour tirer en rafale,,,Pistola ad anelli: tieni premuto [#] per la raffica,
+Teleport booths on both sides... here come the guards!,Des cabines de téléportation des deux côtés... voilà les gardes!,,,Cabine di teletrasporto ai due lati... arrivano le guardie!,
+The ring is a safe dial: follow the arrows and the symbols!,L'anneau est un cadran: suis les flèches et les symboles!,,,L'anello è una cassaforte: segui le frecce e i simboli!,
+"Step on the right symbol, then turn back at once!","Marche sur le bon symbole, puis fais demi-tour!",,,Calpesta il simbolo giusto e torna subito indietro!,
+CLANK! Start again... and a guard is coming!,CLANC! On recommence... et un garde arrive!,,,CLANK! Si ricomincia... e arriva una guardia!,
+Click! The control room is open!,Clic! La salle de contrôle est ouverte!,,,Clic! La sala di controllo è aperta!,
+Three mechanics! Beat them and the ship is yours!,Trois mécaniciens! Bats-les et le vaisseau est à toi!,,,Tre meccanici! Sconfiggili e l'astronave è tua!,
+Spikes! They come out of the ground in turn: watch the rhythm,Des piques! Elles sortent chacune à leur tour: suis le rythme,,,Spuntoni! Escono dal terreno a turno: segui il ritmo,
+Electric arcs: cross when they go out,Arcs électriques: passe quand ils s'éteignent,,,Archi elettrici: passa quando si spengono,
+Electric water! Cross on the floating slabs,Eau électrifiée! Traverse sur les dalles flottantes,,,Acqua elettrificata! Attraversa sulle lastre che galleggiano,
+Thunderbolts! You are safe near the lightning rods,La foudre! Près des paratonnerres tu es à l'abri,,,Fulmini! Vicino ai parafulmini sei al sicuro,
+The gate is electrified: destroy the three capacitors,La porte est électrifiée: détruis les trois condensateurs,,,Il cancello è elettrificato: distruggi i tre condensatori,
+Capacitor destroyed! Look for the others,Condensateur détruit! Cherche les autres,,,Condensatore distrutto! Cerca gli altri,
+The gate is off!,La porte est désactivée!,,,Il cancello è spento!,
+Electric floor: orange plates are about to give a shock,Sol électrique: les dalles orange vont envoyer une décharge,,,Pavimento elettrico: le piastre arancioni daranno la scossa,
+This discharge never stops: you need some protection...,Cette décharge ne s'arrête jamais: il te faut une protection...,,,Questa scarica non si ferma mai: serve una protezione...,
+"Hold [#] for the bubble: 3 seconds, then let it recharge","Garde [#] pour la bulle: 3 secondes, puis laisse-la se recharger",,,"Tieni premuto [#] per la bolla: 3 secondi, poi lasciala ricaricare",
+Enter the big hall!,Entre dans la grande salle!,,,Entra nella grande sala!,
+Wave 1: the guards!,Vague 1: les gardes!,,,Ondata 1: le guardie!,
+Wave 2: jumpers and flyers too!,Vague 2: ceux qui sautent et ceux qui volent!,,,Ondata 2: anche quelli che saltano e quelli che volano!,
+Wave 3: the muscular aliens!,Vague 3: les aliens musclés!,,,Ondata 3: gli alieni muscolosi!,
+Wave 4: some old friends...,Vague 4: de vieilles connaissances...,,,Ondata 4: vecchie conoscenze...,
+Wave 5: his fifteen cloaked guards!,Vague 5: ses quinze gardes à cape!,,,Ondata 5: le sue quindici guardie col mantello!,
+Hit him when he opens! Hide behind the columns,Frappe-le quand il s'ouvre! Cache-toi derrière les colonnes,,,Colpiscilo quando si apre! Riparati dietro le colonne,
+"When its tentacles get stuck in the ground, hit its big eye!","Quand ses tentacules restent plantés, frappe son grand oeil!",,,"Quando i tentacoli restano piantati a terra, colpisci l'occhio!",
+It charges like a bull: make it crash into the wall!,Il charge comme un taureau: fais-le s'écraser contre le mur!,,,Carica come un toro: fallo sbattere contro il muro dell'arena!,
+Hit the green balls of plasma to send them back! Dodge the cars!,Frappe les boules vertes pour les renvoyer! Évite les voitures!,,,Colpisci le sfere verdi per rimandarle indietro! Schiva le auto!,
+Four roots feed its shield: destroy them all!,Quatre racines alimentent son bouclier: détruis-les toutes!,,,Quattro radici alimentano lo scudo: distruggile tutte!,
+It has fled to the Colosseum: follow the green trail!,Il s'est enfui vers le Colisée: suis la trace verte!,,,È fuggito verso il Colosseo: segui la scia verde!,
+It has fled to Via dei Fori Imperiali: follow the green trail!,Il a fui vers la Via dei Fori Imperiali: suis la trace verte!,,,È fuggito ai Fori Imperiali: segui la scia verde!,
+It is waiting in Piazza Venezia: this is the last fight!,Il attend Piazza Venezia: c'est le dernier combat!,,,Ti aspetta in piazza Venezia: è la battaglia finale!,
+Language,Langue,Sprache,Idioma,Lingua,Språk
+Video settings,Réglages vidéo,Grafikeinstellungen,Ajustes de vídeo,Impostazioni video,Grafikinställningar
+Fullscreen,Plein écran,Bildschirmfüllend,Pantalla completa,Schermo intero,Fullskärm
+V-Sync,,,,,
+Centered infobar,Centrer barre d’état,HUD zentrieren,HUD centrado,HUD centrato,Centrerat statusfält
+Infobar scale,Taille barre d’état,HUD-Maßstab,Tamaño HUD,Dimensione HUD,Statusfältstorlek
+Automatic camera,Caméra automatique,Automatische Kamera,Cámara automática,Videocamera auto.,Automatisk kamera
+Antialiasing,Anticrénelage,Antialiasing,Antialiasing,Antialiasing,Kantutjämning
+MSAA 2x,,,,,
+MSAA 4x,,,,,
+MSAA 8x,,,,,
+Preferred display,Écran préféré,,,Schermo preferito,
+Display,Écran,,,Schermo,
+The new antialiasing level will take,Le nouveau niveau d’anticrénelage sera,,,Il nuovo livello di antialiasing avrà,
+effect when you restart the game.,effectif après un redémarrage du jeu.,,,effetto quanto riavvierai il gioco.,
+Anaglyph 3D,3D anaglyphe,,,3D anaglifico,
+Player-relative controls,Contrôles relatifs au joueur,Spieler-bezogene Steuerung,Controles relativos al jugador,Controlli relativi al giocatore,Spelarstyrda kontroller
+Music,Musique,Musik,Música,Musica,Musik
+Keyboard controls,Commandes clavier,Tastatur konfigurieren,Configurar el teclado,Configura la tastiera,Konfigurera tangentbordet
+Gamepad controls,Commandes manette,Gamepad konfigurieren,Configurar el mando,Configura il gamepad,Konfigurera handkontrollen
+Mouse controls,Commandes souris,Maus konfigurieren,Configurar el ratón,Configura il mouse,Konfigurera musen
+"Press [RETURN] to assign a new key, or [X] to clear it","Appuie sur [ENTRÉE] pour réaffecter une touche, ou [X] pour l’effacer",,,"Premi [INVIO] per assegnare un nuovo tasto, oppure [X] per rimuoverlo",
+"Press [A] to assign a new button, or [X] to clear it","Appuie sur [A] pour réaffecter un bouton, ou [X] pour l’effacer",,,"Premi [A] per assegnare un nuovo bottone, oppure [X] per rimuoverlo",
+"Press a key now, or [ESC] to cancel","Appuie sur la touche de ton choix, ou [ÉCHAP] pour annuler",,,"Premi un tasto ora, oppure [ESC] per annullare",
+"Press a button now, or [START] to cancel","Appuie sur le bouton de ton choix, ou [START] pour annuler",,,"Premi un bottone ora, oppure [START] per annullare",
+No gamepad detected,Aucune manette détectée,Kein Gamepad erkannt,,Nessun gamepad rilevato,Ingen handkontroll hittades
+Rumble,Vibration,Vibration,Vibración,Vibrazione,Vibration
+Mouse sensitivity,Sensibilité,Mouse sensitivity,,Sensibilità del mouse,
+1/8,,,,,
+2/8,,,,,
+3/8,,,,,
+4/8,,,,,
+5/8,,,,,
+6/8,,,,,
+7/8,,,,,
+8/8,,,,,
+Mouse motion,Mouvement souris,,,Movimenti del mouse,
+Swing camera,La souris contrôle la caméra,,,Orienta videocamera,
+Move Otto,La souris déplace Otto,,,Muovi Otto,
+OK,OK,OK,OK,OK,OK
+« Back,« Retour,« Zurück,« Atrás,« Indietro,« Tillbaka
+Yes,Oui,Ja,Sí,Sì,Ja
+No,Non,Nein,No,No,Nej
+"Yes, monochrome","Oui, monochrome","Ja, Monochrome","Sí, monochrome","Sì, monocromatico","Ja, monochrome"
+"Yes, color","Oui, couleur","Ja, Color","Sí, color","Sì, a colori","Ja, färg"
+You have toggled Anaglyph 3D mode.,Tu as modifié le mode anaglyphe 3D.,,,Hai modificato la modalità anaglifica 3D.,
+Colors will be recalibrated,Les couleurs seront recalibrées,,,I colori verranno ricalibrati quando,
+when you start a new level.,lors du prochain niveau.,,,inizierai un nuovo livello.,
+Press!,Appuie!,Drück!,,Premi!,Tryck!
+Click!,Clique!,,,Fai click!,
+Restore default configuration,Restaurer la configuration par défaut,Standardkonfiguration zurücksetzen,,Ripristina la configurazione predefinita,Återställ standardkonfiguration
+Left click,Clic gauche,,,Click sinistro,
+Middle click,Clic milieu,,,Click centrale,
+Right click,Clic droit,,,Click destro,
+Button,Bouton,,,Bottone,
+Scroll up,Défiler vers le haut,,,Scorri verso l'alto,
+Scroll down,Défiler vers le bas,,,Scorri verso il basso,
+···,,,,,
+Go forward,Avancer,Vorwärts,,Avanti,Gå framåt
+Go backwards,Reculer,Rückwärts,,Indietro,Gå bakåt
+Go left,Aller à gauche,Nach links,,Sinistra,Gå åt vänster
+Go right,Aller à droite,Nach rechts,,Destra,Gå åt höger
+Previous weapon,Arme précédente,Vorherige Waffe,,Arma precedente,Föregående vapen
+Next weapon,Arme suivante,Nächste Waffe,,Arma successiva,Nästa vapen
+Shoot,Tirer,Schießen,,Spara,Skjuta
+"Punch, pickup","Frapper, ramasser","Schlagen, aufheben",,"Pugno, raccogli","Slå, plocka upp"
+Jump,Sauter,Springen,,Salta,Hoppa
+Reset camera,Réinitialiser caméra,Kamera zurück,,Resetta videocamera,Kameraläge
+Turn camera left,Pivoter caméra à gauche,Kamera nach links,,Ruota camera a sinistra,Sväng kamera åt vänster
+Turn camera right,Pivoter caméra à droite,Kamera nach rechts,,Ruota camera a destra,Sväng kamera åt höger
+GAME DESIGN,GAME DESIGN,,,DESIGN DEL GIOCO,
+PROGRAMMING,PROGRAMMATION,,,PROGRAMMAZIONE,
+ART,GRAPHISME,,,GRAFICA,
+MUSIC,MUSIQUE,,,MUSICA,
+ADDITIONAL PROGRAMMING,PROG ADDITIONNELLE,,,PROGRAMMAZIONE AGGIUNTIVA,
+"Based on the game Otto Matic by Pangea Software (2001)","Basé sur le jeu Otto Matic de Pangea Software (2001)",,,"Basato sul gioco Otto Matic di Pangea Software (2001)",
+"Otto Matic is a trademark of Pangea Software, Inc. © 2001 Pangea Software, Inc.","Otto Matic est une marque de Pangea Software, Inc. © 2001 Pangea Software, Inc.",,,"Otto Matic è un marchio di Pangea Software, Inc. © 2001 Pangea Software, Inc.",
+CREATED BY,CRÉÉ PAR,,,IDEATO E REALIZZATO DA,
+EVERYTHING THAT IS NEW,TOUT CE QUI EST NOUVEAU,,,TUTTO CIÒ CHE C'È DI NUOVO,
+Story and characters,Histoire et personnages,,,Storia e personaggi,
+Design of the ten levels,Conception des dix niveaux,,,Design dei dieci livelli,
+New graphics and models,Nouveaux graphismes et modèles,,,Nuova grafica e nuovi modelli,
+New programming,Nouvelle programmation,,,Nuova programmazione,
+WITH THE HELP OF,AVEC L'AIDE DE,,,CON L'AIUTO DI,
+to generate textures and code,pour générer textures et code,,,per generare texture e codice,
+"The original game by Pangea Software, 2001","Le jeu original de Pangea Software, 2001",,,"Il gioco originale di Pangea Software, 2001",
+VERSION FOR MODERN COMPUTERS,VERSION POUR ORDINATEURS MODERNES,,,VERSIONE PER COMPUTER MODERNI,
+"Music, sounds and part of the graphics and code of Otto Matic 2 come from the original game.","La musique, les sons et une partie des graphismes et du code d'Otto Matic 2 viennent du jeu original.",,,"Musica, suoni e parte della grafica e del codice di Otto Matic 2 vengono dal gioco originale.",
+Original material used under the CC BY-NC-SA 4.0 license.,Matériel original utilisé sous licence CC BY-NC-SA 4.0.,,,Materiale originale usato con licenza CC BY-NC-SA 4.0.,
+All humans rescued,Tous les humains sont saufs,Alle Menschen wurden gerettet,,Tutti gli umani sono salvati,Alla människor har räddats
+%d humans missing,%d humains manquants,Es fehlen %d Menschen,,%d umani scomparsi,%d människor saknas
+1 human missing,1 humain manquant,Es fehlt 1 Mensch,,1 umano scomparso,1 människa saknas
+MESSAGE FROM THE EARTH,MESSAGE DE LA TERRE,,,MESSAGGIO DALLA TERRA,
+"Otto, we have a new mission for you.","Otto, nous avons une nouvelle mission pour toi.",,,"Otto, abbiamo una nuova missione per te.",
+Humans kidnapped by the aliens of Planet X and never recovered have been sighted on planet Zaffira.,Des humains enlevés par les aliens de la Planète X et jamais retrouvés ont été signalés sur la planète Zaffira.,,,Sul pianeta Zaffira sono stati segnalati umani rapiti dagli alieni del Pianeta X e non ancora recuperati.,
+"The planet seems to be a secret laboratory, where the brain aliens run genetic experiments to make themselves stronger.","La planète serait un laboratoire secret, où les aliens cerveaux font des expériences génétiques pour devenir plus forts.",,,"Pare che il pianeta sia un laboratorio segreto, dove gli alieni cervello fanno esperimenti genetici per potenziarsi.",
+"Their research does not seem to have stopped, even after the defeat of the Giant Brain.","Leurs recherches ne semblent pas avoir cessé, même après la défaite du Cerveau Géant.",,,"Le ricerche, anche dopo la sconfitta del Cervello Gigante, non sembrano essersi fermate.",
+Find the humans and bring them to safety. Good luck!,Retrouve les humains et mets-les à l'abri. Bonne chance!,,,Trova gli umani e portali in salvo. Buona fortuna!,
+MESSAGE TO THE EARTH,MESSAGE POUR LA TERRE,,,MESSAGGIO PER LA TERRA,
+Otto here. I am leaving Zaffira.,Ici Otto. Je quitte Zaffira.,,,Qui Otto. Sto lasciando Zaffira.,
+I found a map: I have identified 4 more planets where the brain aliens run their experiments.,J'ai trouvé une carte: j'ai identifié 4 autres planètes où les aliens cerveaux font leurs expériences.,,,Ho trovato una mappa: ho identificato altri 4 pianeti dove gli alieni cervello fanno esperimenti.,
+"Before I come back to the Earth, I will go and see if there are more humans to rescue.","Avant de rentrer sur Terre, j'irai voir s'il y a d'autres humains à sauver.",,,Prima di tornare sulla Terra andrò a vedere se ci sono altri umani da salvare.,
+Over and out. Otto,Terminé. Otto,,,Passo e chiudo. Otto,
+LABORATORY PLANETS,PLANÈTES LABORATOIRES,,,PIANETI LABORATORIO,
+Zaffira,Zaffira,,,Zaffira,
+Press Enter to continue,Appuie sur Entrée pour continuer,,,Premi Invio per continuare,
+A robot from the Earth! So nobody has forgotten us.,Un robot de la Terre! Alors on ne nous a pas oubliés.,,,Un robot dalla Terra! Allora non ci hanno dimenticati.,
+The brain aliens abandoned this laboratory: their experiments went too far.,Les aliens cerveaux ont abandonné ce laboratoire: leurs expériences sont allées trop loin.,,,"Questo laboratorio è stato abbandonato dagli alieni cervello, perché i loro esperimenti sono andati troppo oltre.",
+But there are still humans trapped down here.,Mais il y a encore des humains bloqués ici.,,,Però ci sono ancora umani bloccati qui dentro.,
+"Take that tunnel: it goes underground. Watch out, the traps still work!","Prends ce tunnel: il descend sous terre. Attention, les pièges marchent encore!",,,"Prendi quel tunnel: va sotto terra. Attento, le trappole funzionano ancora!",
+"You made it! Look, there is a hole in the ceiling.","Tu as réussi! Regarde, il y a un trou dans le plafond.",,,"Ce l'hai fatta! Guarda, c'è un buco nel soffitto.",
+"And I suppose that is your spaceship, right under it.","Et je suppose que c'est ton vaisseau, juste en dessous.",,,E suppongo che quella lì sotto sia la tua astronave.,
+"Don't worry: it wasn't your rocket that made the hole. It was a monster created by the aliens: it escaped through there some time ago.","Ne t'inquiète pas: ce n'est pas ta fusée qui a fait le trou. C'est un monstre créé par les aliens: il s'est échappé par là il y a longtemps.",,,"Non preoccuparti: non è stato il tuo razzo a fare il buco. È stato un mostro creato dagli alieni, scappato da lì tempo fa.",
+"Now take me home, please. The blue fuel in this room is all yours!","Maintenant ramène-moi à la maison, s'il te plaît. Le carburant bleu de cette salle est à toi!",,,"Adesso portami a casa, per favore. Il carburante blu di questa stanza è tutto tuo!",
+Otto has set off a bomb: run to the ship and escape!,Otto a activé une bombe: cours au vaisseau et fuis!,,,Otto ha attivato un ordigno: corri all'astronave e scappa!,
+"Otto, according to the computer we have arrived. There should be a planet with a ring right here.","Otto, d'après l'ordinateur nous sommes arrivés. Il devrait y avoir une planète avec un anneau juste ici.",,,"Otto, secondo il computer siamo arrivati. Proprio qui dovrebbe esserci un pianeta con un anello.",
+But I only see rocks... The planet has been destroyed!,Mais je ne vois que des rochers... La planète a été détruite!,,,Ma io vedo solo rocce... Il pianeta è stato distrutto!,
+"How far did the brain aliens go with their experiments, if they ended up blowing up a whole planet and leaving nothing but these asteroids?","Jusqu'où les aliens cerveaux sont-ils allés avec leurs expériences, s'ils ont fini par détruire une planète entière en ne laissant que ces astéroïdes?",,,"Quanto si saranno spinti oltre con gli esperimenti gli alieni cervello, se sono arrivati a distruggere un pianeta intero e a lasciare solo questi asteroidi?",
+"Wait, look over there! That asteroid is bigger than the others, and there is a glowing orange dome on it.","Attends, regarde là-bas! Cet astéroïde est plus gros que les autres, et il y a un dôme orange lumineux dessus.",,,"Aspetta, guarda laggiù! Quell'asteroide è più grosso degli altri, e sopra c'è una cupola arancione luminosa.",
+It's a barrier: the ship can't get through it.,C'est une barrière: le vaisseau ne peut pas la traverser.,,,È una barriera: l'astronave non può attraversarla.,
+"We will land just outside. Find a way in, Otto, and see what that light is. I'll wait for you on board!","Nous allons nous poser juste à côté. Trouve un moyen d'entrer, Otto, et va voir cette lumière. Je t'attends à bord!",,,"Atterriamo appena fuori. Trova il modo di entrare, Otto, e scopri che cos'è quella luce. Io ti aspetto a bordo!",
+Otto! What a relief to see you. Welcome to Opale.,Otto! Quel soulagement de te voir. Bienvenue sur Opale.,,,Otto! Che sollievo vederti. Benvenuto su Opale.,
+"On this planet the brain aliens tested the intelligence of humans, to see if we could find our way out of an enormous maze.","Sur cette planète, les aliens cerveaux ont testé l'intelligence des humains: saurions-nous sortir d'un labyrinthe énorme?",,,In questo pianeta gli alieni cervello hanno testato l'intelligenza degli umani e la loro capacità di uscire da un labirinto enorme.,
+"The aliens are gone from here, but there are still humans in the maze, looking for the way out. I came back to the entrance.","Les aliens ne sont plus là, mais il y a encore des humains dans le labyrinthe qui cherchent la sortie. Moi, je suis revenu à l'entrée.",,,"Gli alieni non ci sono più, ma dentro il labirinto ci sono ancora umani che cercano di uscire. Io sono tornato all'ingresso.",
+"At the end of the maze there should be a base, under that giant brain. The aliens wait there for the humans who get out, to study their brains.","Au bout du labyrinthe il devrait y avoir une base, sous ce cerveau géant. Les aliens y attendent les humains qui sortent, pour étudier leur cerveau.",,,"Alla fine del labirinto ci dovrebbe essere una base, sotto quel cervello gigante: gli alieni aspettano gli umani che escono, per studiare il loro cervello.",
+They suppose that it works better than the brain of those who never arrive... like me.,Ils supposent qu'il marche mieux que celui des humains qui n'arrivent jamais... comme moi.,,,Suppongono che funzioni meglio di quello di chi non arriva mai... come me.,
+"Look for the chalk arrows on the floor: some of us left them. And each district has its own colour and symbol. Good luck, Otto!","Cherche les flèches à la craie sur le sol: certains d'entre nous les ont laissées. Et chaque quartier a sa couleur et son symbole. Bonne chance, Otto!",,,"Cerca le frecce di gesso sul pavimento: le ha lasciate qualcuno di noi. E ogni quartiere ha il suo colore e il suo simbolo. Buona fortuna, Otto!",
+Brain aliens left:,Aliens cerveaux restants:,,,Alieni cervello rimasti:,
+INCOMING MESSAGE. From: the Son of the Giant Brain. To: the scientists of the laboratory of Opale.,MESSAGE ENTRANT. De: le Fils du Cerveau Géant. À: les scientifiques du laboratoire d'Opale.,,,MESSAGGIO IN ARRIVO. Da: il Figlio del Cervello Gigante. A: gli scienziati del laboratorio di Opale.,
+"The Giant Brain has been defeated. I am his son, and I have taken his place. From now on you take orders from me!","Le Cerveau Géant a été vaincu. Je suis son fils et j'ai pris sa place. Désormais, c'est à moi que vous obéissez!",,,Il Cervello Gigante è stato sconfitto. Io sono suo figlio e ho preso il suo posto. Da adesso prendete ordini da me!,
+"There is more: the creature of the laboratory on Rubina is free. It is roaming through space, destroying one planet after another.",Ce n'est pas tout: la créature du laboratoire de Rubina est libre. Elle erre dans l'espace et détruit les planètes l'une après l'autre.,,,C'è dell'altro: la creatura del laboratorio di Rubina è libera. Vaga per lo spazio e distrugge un pianeta dopo l'altro.,
+"I am writing from my spaceship, right above you. I want to know everything you have discovered so far about the human brain.","Je vous écris de mon vaisseau, juste au-dessus de vous. Je veux savoir tout ce que vous avez découvert jusqu'ici sur le cerveau humain.",,,"Vi scrivo dalla mia astronave, proprio sopra di voi. Voglio sapere tutto quello che avete scoperto finora sul cervello degli umani.",
+One of you scientists must come out at once and let my beam pick him up. He will report to me in person. Do not keep me waiting!,"Que l'un de vous, scientifiques, sorte tout de suite et se laisse emporter par mon rayon. Il me fera son rapport en personne. Ne me faites pas attendre!",,,Uno di voi scienziati esca subito e si faccia prelevare dal mio raggio. Mi riferirà tutto di persona. Non fatemi aspettare!,
+Otto: He is waiting for a scientist... He is going to get a robot!,Otto: Il attend un scientifique... Il va recevoir un robot!,,,Otto: Aspetta uno scienziato... Gli arriverà un robot!,
+"Otto: Out there, a shuttle... It's the Son of the Giant Brain! He is running away to the planet!","Otto: Dehors, une navette... C'est le Fils du Cerveau Géant! Il s'enfuit vers la planète!",,,"Otto: Là fuori, una navetta... È il Figlio del Cervello Gigante! Sta scappando sul pianeta!",
+"The Son: A robot?! I had asked for a scientist! Goodbye, tin can: you will never get into my control room!","Le Fils: Un robot?! J'avais demandé un scientifique! Adieu, boîte de conserve: tu n'entreras jamais dans ma salle de contrôle!",,,"Il Figlio: Un robot?! Io avevo chiesto uno scienziato! Addio, barattolo: nella mia sala di controllo non entrerai mai!",
+"The Son: Only I know the combination! ...And I wrote it next to the door, because I always forget it.","Le Fils: Moi seul connais la combinaison! ...Et je l'ai écrite à côté de la porte, parce que je l'oublie toujours.",,,"Il Figlio: La combinazione la so soltanto io! ...E l'ho scritta accanto alla porta, perché me la dimentico sempre.",
+"Otto: Arrows, symbols... and notches all along the floor. This whole ring is the dial of a safe, and I am the pointer!","Otto: Des flèches, des symboles... et des crans tout le long du sol. Cet anneau est le cadran d'un coffre, et l'aiguille, c'est moi!",,,"Otto: Frecce, simboli... e tacche lungo tutto il pavimento. Questo anello è il quadrante di una cassaforte, e la lancetta sono io!",
+Otto: No more mechanics. Now I am the captain here!,"Otto: Plus de mécaniciens. Maintenant, c'est moi le capitaine!",,,Otto: Meccanici sistemati. Adesso il capitano sono io!,
+Otto: Hard about! Back to the planet: the Son can't be far away.,Otto: Demi-tour! On retourne sur la planète: le Fils ne peut pas être loin.,,,Otto: Tutta la barra! Si torna sul pianeta: il Figlio non può essere lontano.,
+The ship goes back to the planet...,Le vaisseau retourne vers la planète...,,,L'astronave torna verso il pianeta...,
+Otto: The Son of the Giant Brain landed on this side of the planet. Crystals and lightning everywhere... I'd better watch my step!,Otto: Le Fils du Cerveau Géant s'est posé de ce côté de la planète. Des cristaux et des éclairs partout... Attention où je mets les pieds!,,,Otto: Il Figlio del Grande Cervello è atterrato da questa parte del pianeta. Cristalli e fulmini dappertutto... meglio stare attento a dove metto i piedi!,
+Otto: His camp! ...But there's nobody here. He must have left in a hurry.,Otto: Son camp! ...Mais il n'y a personne. Il a dû partir en vitesse.,,,Otto: Il suo accampamento! ...Ma non c'è nessuno. Dev'essere scappato in fretta.,
+Otto: And he forgot this. A bubble generator: whoever is inside is invincible!,"Otto: Et il a oublié ça. Un générateur de bulle: à l'intérieur, on est invincible!",,,Otto: E ha dimenticato questo. Un generatore di bolle: chi ci sta dentro è invincibile!,
+"Otto: I can't shoot from inside, and it lasts three seconds, but it will get me through that discharge outside. The ship can pick me up beyond it!","Otto: De l'intérieur je ne peux pas tirer, et elle dure trois secondes, mais elle me fera traverser la décharge là-dehors. Le vaisseau peut venir me chercher au-delà!",,,"Otto: Da dentro non posso sparare e dura tre secondi, ma mi farà attraversare la scarica là fuori. L'astronave può venirmi a prendere dall'altra parte!",
+Otto: No sign of him here. But the planet is big: I'll take the ship and look for him somewhere else!,Otto: Aucune trace de lui ici. Mais la planète est grande: je reprends le vaisseau et je le cherche ailleurs!,,,Otto: Qui non c'è traccia di lui. Ma il pianeta è grande: riprendo l'astronave e lo cerco da un'altra parte!,
+Otto: That's his shuttle! Then he must be somewhere around here... and that hall looks just like his style.,Otto: C'est sa navette! Alors il doit être dans les environs... et cette salle est tout à fait son genre.,,,Otto: Quella è la sua navetta! Allora dev'essere nei dintorni... e quella sala è proprio nel suo stile.,
+The Son: The tin can again?! You followed me all the way here?,Le Fils: Encore la boîte de conserve?! Tu m'as suivi jusqu'ici?,,,Il Figlio: Ancora il barattolo di latta?! Mi hai seguito fin qui?,
+The Son: A king doesn't get his hands dirty. Also because I have no hands. GUARDS!,"Le Fils: Un roi ne se salit pas les mains. D'ailleurs, je n'ai pas de mains. GARDES!",,,Il Figlio: Un re non si sporca le mani. Anche perché non ho le mani. GUARDIE!,
+Otto: Call whoever you like. I have all day!,Otto: Appelle qui tu veux. J'ai toute la journée!,,,Otto: Chiama pure chi vuoi. Ho tutto il giorno!,
+"The Son: Enough! It's always the same story: if you want something done properly, you have to do it yourself.","Le Fils: Assez! C'est toujours la même histoire: pour que ce soit bien fait, il faut le faire soi-même.",,,"Il Figlio: Basta! È sempre la solita storia: se vuoi una cosa fatta bene, devi fartela da solo.",
+Otto: Your father said that too. Come on down!,Otto: Ton père disait ça aussi. Descends donc!,,,Otto: Lo diceva anche tuo padre. Vieni giù!,
+"Otto: Like father, like son.","Otto: Tel père, tel fils.",,,"Otto: Tale padre, tale figlio.",
+Otto: What's that noise outside? Another ship?!,Otto: Quel est ce bruit dehors? Encore un vaisseau?!,,,Otto: Cos'è questo rumore là fuori? Un'altra astronave?!,
+"President: Don't be afraid, brave robot! I am the President of the people you call the Brains.","Présidente: N'aie pas peur, brave robot! Je suis la Présidente du peuple que tu appelles les Cerveaux.",,,"Presidentessa: Non temere, coraggioso robot! Sono la Presidentessa della civiltà che tu chiami i Cervelloni.",
+Otto: President? So... you are not here to zap me?,Otto: Présidente? Alors... vous n'êtes pas là pour me foudroyer?,,,Otto: Presidentessa? Quindi... non è qui per fulminarmi?,
+President: Quite the opposite! The Giant Brain and his Son led a criminal organization. We had been trying to stop them for a long time.,Présidente: Bien au contraire! Le Cerveau Géant et son Fils dirigeaient une organisation criminelle. Nous essayions de les arrêter depuis longtemps.,,,Presidentessa: Al contrario! Il Grande Cervello e suo Figlio guidavano un'organizzazione criminale. Cercavamo di fermarli da molto tempo.,
+"President: You did it in our place. On behalf of all my people: thank you, Otto!","Présidente: Tu l'as fait à notre place. Au nom de tout mon peuple: merci, Otto!",,,"Presidentessa: Ci sei riuscito tu al posto nostro. A nome di tutto il mio popolo: grazie, Otto!",
+"President: We are peaceful, and we are no threat to the humans. Kidnappings, laboratories, experiments: it was all the work of those two.","Présidente: Nous sommes pacifiques et ne menaçons pas les humains. Enlèvements, laboratoires, expériences: c'était l'oeuvre de ces deux-là.",,,"Presidentessa: Noi siamo pacifici e non siamo una minaccia per gli umani. Rapimenti, laboratori, esperimenti: era tutta opera di quei due.",
+Otto: That's good news. Then I can finally go home!,Otto: Voilà une bonne nouvelle. Je peux enfin rentrer à la maison!,,,Otto: Questa è una bella notizia. Allora posso finalmente tornare a casa!,
+President: I'm afraid there is some bad news too. The monster set free on Rubina is heading for the Earth!,Présidente: Il y a hélas une mauvaise nouvelle. Le monstre libéré sur Rubina se dirige vers la Terre!,,,Presidentessa: Purtroppo ce n'è anche una brutta. Ho saputo che il mostro liberato su Rubina si sta dirigendo verso la Terra!,
+Otto: The Earth?! I'll never get there in time: my rocket is too slow... and I don't even know where it is any more!,Otto: La Terre?! Je n'arriverai jamais à temps: ma fusée est trop lente... et je ne sais même plus où elle est!,,,Otto: La Terra?! Non arriverò mai in tempo: il mio razzo è troppo lento... e non so neanche più dove sia!,
+"President: We have found it. And, if you allow us, we will install an upgrade: with a jump into hyperspace it will be much faster!","Présidente: Nous l'avons retrouvée. Et, si tu le permets, nous y installerons une amélioration: avec un saut dans l'hyperespace, elle ira bien plus vite!",,,"Presidentessa: Lo abbiamo ritrovato noi. E, se permetti, installeremo un aggiornamento: con un salto nell'iperspazio sarà molto più veloce!",
+"President: Done! Beware of the asteroids that fall into the tunnel, and even more of the black holes.","Présidente: C'est fait! Méfie-toi des astéroïdes qui tombent dans le tunnel, et plus encore des trous noirs.",,,"Presidentessa: Fatto! Attento agli asteroidi che finiscono nel tunnel, e ancora di più ai buchi neri.",
+"President: Forgive us if we can't do more. We are a people of peace, without weapons: that is why we never managed to stop the Giant Brain.","Présidente: Pardonne-nous de ne pouvoir faire plus. Nous sommes un peuple de paix, sans armes: voilà pourquoi nous n'avons jamais pu arrêter le Cerveau Géant.",,,"Presidentessa: Scusaci se non possiamo fare di più. Siamo un popolo di pace, senza armi: per questo non riuscivamo a fermare il Grande Cervello.",
+"President: All we can give you is our very best wishes. Good luck, Otto!","Présidente: Nous ne pouvons que te souhaiter bonne chance de tout coeur. Bonne chance, Otto!",,,"Presidentessa: Possiamo solo augurarti tutta la fortuna dell'universo. Buona fortuna, Otto!",
+"Otto: That's more than enough, Madam President. Hold on, Earth: I'm coming!","Otto: C'est plus que suffisant, Madame la Présidente. Tiens bon, Terre: j'arrive!",,,"Otto: È più che sufficiente, signora Presidentessa. Resisti, Terra: sto arrivando!",
+Energy,Énergie,,Energía,Energia,
+Bubble,Bulle,,Burbuja,Bolla,
+Lives:,Vies:,,Vidas:,Vite:,
+Distance to the Earth,Route vers la Terre,,Camino a la Tierra,Rotta per la Terra,
+Go around the wall to the left and right: avoid the asteroids!,Tourne autour de la paroi à gauche et à droite: évite les astéroïdes!,,,Gira lungo la parete a destra e a sinistra: evita gli asteroidi!,
+Hold # for the bubble: nothing can hurt you for a while,Maintiens # pour la bulle: rien ne peut te blesser un moment,,,Tieni premuto # per la bolla: per un po' niente ti ferisce,
+Belts of stones: tap # to hop over them!,Ceintures de pierres: appuie sur # pour sauter!,,,Cinture di sassi: tocca # per saltarle!,
+"Black hole! Don't fall in, but graze it: it will throw you forward","Trou noir! Ne tombe pas dedans, mais frôle-le: il te lancera",,,"Buco nero! Non caderci, ma sfioralo: ti lancerà in avanti",
+"The way is closed: go through the gap, where the ring shines","Passage fermé: passe par l'ouverture, où l'anneau brille",,,"La strada è chiusa: passa dal varco, dove brilla l'anello",
+A giant black hole is chasing you! Take the rings to go faster,Un trou noir géant te poursuit! Prends les anneaux pour accélérer,,,Un buco nero gigante ti insegue! Prendi gli anelli per accelerare,
+Gravity slingshot!,Fronde gravitationnelle!,,¡Tirachinas gravitatorio!,Fionda gravitazionale!,
+The black hole has sent you back in time!,Le trou noir t'a renvoyé en arrière dans le temps!,,,Il buco nero ti ha rispedito indietro nel tempo!,
+An extra life!,Une vie de plus!,,¡Una vida más!,Una vita in più!,
+Otto: The Earth! Home at last... I hope I'm in time.,Otto: La Terre! Enfin chez moi... j'espère arriver à temps.,,,Otto: La Terra! Finalmente a casa... spero di essere in tempo.,
+Otto: Rome! So this is where the monster is heading... but I don't see it.,Otto: Rome! C'est donc ici que se dirige le monstre... mais je ne le vois pas.,,,Otto: Roma! Dunque è qui che si sta dirigendo il mostro... ma non lo vedo.,
+Otto: I've arrived before it. I'll take a few steps... but with my antennas up!,Otto: Je suis arrivé avant lui. Je fais quelques pas... mais les antennes dressées!,,,Otto: Sono arrivato prima di lui. Faccio due passi... ma con le antenne dritte!,
+Circus Maximus,Circus Maximus,,Circo Máximo,Circo Massimo,
+Arch of Constantine,Arc de Constantin,,Arco de Constantino,Arco di Costantino,
+Colosseum,Colisée,,Coliseo,Colosseo,
+Arch of Titus,Arc de Titus,,Arco de Tito,Arco di Tito,
+Basilica of Maxentius,Basilique de Maxence,,Basílica de Majencio,Basilica di Massenzio,
+Roman Forum,Forum romain,,Foro Romano,Foro Romano,
+Arch of Septimius Severus,Arc de Septime Sévère,,Arco de Septimio Severo,Arco di Settimio Severo,
+Forum of Augustus,Forum d'Auguste,,Foro de Augusto,Foro di Augusto,
+Forum of Caesar,Forum de César,,Foro de César,Foro di Cesare,
+Trajan's Column,Colonne Trajane,,Columna de Trajano,Colonna Traiana,
+Piazza Venezia,Piazza Venezia,,Piazza Venezia,Piazza Venezia,
+The Gorgoplasm,Le Gorgoplasme,,,Il Gorgoplasma,
+"Otto: The creature of the Rubina laboratory! And it has grown... Rome is not your dinner, Gorgoplasm!","Otto: La créature du laboratoire de Rubina! Et elle a grandi... Rome n'est pas ton dîner, Gorgoplasme!",,,"Otto: La creatura del laboratorio di Rubina! Ed è cresciuta... Roma non è la tua cena, Gorgoplasma!",
+Otto: So you want to play the gladiator? Then I will be the bullfighter!,"Otto: Tu veux jouer au gladiateur? Alors moi, je serai le torero!",,,Otto: Vuoi fare il gladiatore? Allora io farò il torero!,
+Otto: It got bigger again! And it's throwing plasma around... what if I return it to the sender?,Otto: Il a encore grossi! Et il lance du plasma... et si je le renvoyais à l'expéditeur?,,,Otto: È cresciuto ancora! E lancia plasma dappertutto... e se lo rispedissi al mittente?,
+"Otto: Nowhere left to run, Gorgoplasm. It ends here, in Piazza Venezia!","Otto: Tu ne peux plus fuir, Gorgoplasme. Tout finit ici, Piazza Venezia!",,,"Otto: Non puoi più scappare, Gorgoplasma. Finisce qui, a piazza Venezia!",
+Otto: It's over. Rome is safe... and the Earth too. Now I really need an oil change!,Otto: C'est fini. Rome est sauvée... et la Terre aussi. Maintenant j'ai vraiment besoin d'une vidange!,,,Otto: È finita. Roma è salva... e anche la Terra. Adesso mi serve proprio un cambio d'olio!,
+"Otto saves the Earth once again, after an epic battle in Rome!","Otto sauve la Terre encore une fois, après une bataille épique à Rome!",,,"Otto salva la Terra un'altra volta, dopo un'epica battaglia a Roma!",
+From the Circus Maximus to Piazza Venezia: the Gorgoplasm is defeated and the monuments are safe.,Du Circus Maximus à la Piazza Venezia: le Gorgoplasme est vaincu et les monuments sont saufs.,,,Dal Circo Massimo a piazza Venezia: il Gorgoplasma è sconfitto e i monumenti sono salvi.,
+Historic day: Earthlings and Brain Aliens sign an alliance of peace and friendship!,Jour historique: Terriens et Cerveaux signent une alliance de paix et d'amitié!,,,Giornata storica: terrestri e cervelloni firmano un'alleanza di pace e amicizia!,
+"And the whole galaxy says: thank you, Otto!","Et toute la galaxie dit: merci, Otto!",,,"E tutta la galassia dice: grazie, Otto!",
+THE END,FIN,,,FINE,
+OTTO MATIC,OTTO MATIC,,,OTTO MATIC,
+The story so far...,Résumé des épisodes précédents...,,,Nelle avventure precedenti...,
+Press Return to skip,Appuie sur Retour pour passer,,,Premi Invio per saltare,
+1957. The flying saucers of Planet X reach the Earth...,1957. Les soucoupes volantes de la Planète X arrivent sur Terre...,,,1957. I dischi volanti del Pianeta X arrivano sulla Terra...,
+"...and the Brain Aliens abduct the humans, to make them slaves of the Giant Brain!",...et les Cerveaux enlèvent les humains pour en faire les esclaves du Cerveau Géant!,,,"...e gli alieni cervello rapiscono gli umani, per farne schiavi del Cervello Gigante!",
+Only one robot can stop them: Otto Matic!,Un seul robot peut les arrêter: Otto Matic!,,,Solo un robot può fermarli: Otto Matic!,
+"From planet to planet, Otto follows the kidnappers to free the prisoners.","De planète en planète, Otto poursuit les ravisseurs pour libérer les prisonniers.",,,"Di pianeta in pianeta, Otto insegue i rapitori per liberare i prigionieri.",
+He fights mutant robots among the ruins of Knarr...,Il combat des robots mutants dans les ruines de Knarr...,,,Combatte i robot mutanti tra le rovine di Knarr...,
+...the clowns of an amusement park above the clouds...,...les clowns d'un parc d'attractions au-dessus des nuages...,,,...i pagliacci di un luna park sopra le nuvole...,
+...and the giant creatures of the jungle of Sulak!,...et les créatures géantes de la jungle de Sulak!,,,...e le creature giganti della giungla di Sulak!,
+With a stolen flying saucer he frees the humans from the prison camp.,"Avec une soucoupe volée, il libère les humains du camp de prisonniers.",,,Con un disco volante rubato libera gli umani dal campo di prigionia.,
+"And at last, on Planet X, he comes face to face with the Giant Brain...","Et enfin, sur la Planète X, il affronte le Cerveau Géant...",,,"E alla fine, sul Pianeta X, si trova davanti al Cervello Gigante...",
+...and defeats him!,...et il le bat!,,,...e lo sconfigge!,
+"The humans go home. The Earth is safe, thanks to Otto!","Les humains rentrent chez eux. La Terre est sauvée, grâce à Otto!",,,"Gli umani tornano a casa. La Terra è salva, grazie a Otto!",
+But some of them are still missing... and a new adventure is about to begin.,Mais certains manquent encore... et une nouvelle aventure va commencer.,,,Ma qualcuno manca ancora all'appello... e una nuova avventura sta per cominciare.,
+Wave,Vague,,,Ondata,
+enemies left:,ennemis restants:,,,nemici rimasti:,
+The Son of the Giant Brain:,Le Fils du Cerveau Géant:,,,Il Figlio del Grande Cervello:,

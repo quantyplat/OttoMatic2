@@ -1,0 +1,4 @@
+# The files of the game must arrive exactly as they are
+Data/** -text
+extern/SDL3/** -text
+extern/SDL3.framework/** -text

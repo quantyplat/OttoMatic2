@@ -1,0 +1,6 @@
+/build*/
+/dist/
+/packaging/*.exe.rc
+.vs/
+.vscode/
+.DS_Store
