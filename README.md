@@ -9,6 +9,16 @@ in English, French and Italian.
 ![The dragon of Smeralda](docs/screenshot2.jpg)
 ![Rome](docs/screenshot3.jpg)
 
+## About this project
+
+I started working on this project some time ago without expecting to achieve a particularly polished result. However, with AI coding
+agents becoming increasingly accessible, particularly Claude Code in my case, it has become much easier to bring my ideas to life.
+The game has now reached a point where I genuinely believe that other fans of Otto Matic might enjoy playing it as much as I do.
+
+The levels are generally shorter than those in the original. My goal was not to compete with modern games in terms of gameplay or
+difficulty. This is simply a one-off passion project aimed at people who, like me, grew up playing Otto Matic and might enjoy
+rediscovering some of the feelings and excitement they experienced as children.
+
 ## The story
 
 The Giant Brain has been defeated and the Earth is safe, but some of the humans abducted by the Brain Aliens never came home.
