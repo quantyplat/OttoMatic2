@@ -871,6 +871,30 @@ void KillSong(void)
 	SndStopFilePlay(gMusicChannel, true);
 }
 
+/*********************** GET SONG TIME *********************/
+//
+// The moment of the song that is heard now, in seconds (a little less than 0 when it has just started).
+// Returns false if no song is playing.
+//
+
+Boolean GetSongTime(float* seconds)
+{
+	static float latency = 0;
+	static uint64_t nextCheck = 0;
+	SCStatus status;
+
+	if (SndChannelStatus(gMusicChannel, sizeof(status), &status) != noErr || !status.scChannelBusy || status.scChannelPaused)
+		return false;
+
+	if (SDL_GetTicks() >= nextCheck)							// (the headphones can be put on or taken off at any moment)
+	{
+		latency = SDL_clamp(GetAudioLatency(), 0.0f, 1.0f);
+		nextCheck = SDL_GetTicks() + 1000;
+	}
+	*seconds = (float) status.scCurrentTime / 65536.0f - latency;
+	return true;
+}
+
 /******************** TOGGLE MUSIC *********************/
 
 void EnforceMusicPausePref(void)

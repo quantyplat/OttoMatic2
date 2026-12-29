@@ -277,6 +277,8 @@ void StopAChannel(short *channelNum);
 extern	void StopAllEffectChannels(void);
 void PlaySong(short songNum, int flags);
 void KillSong(void);
+Boolean GetSongTime(float* seconds);				// the moment of the song that is heard now
+float GetAudioLatency(void);
 extern	short PlayEffect(short effectNum);
 short PlayEffect_Parms3D(short effectNum, OGLPoint3D *where, uint32_t rateMultiplier, float volumeAdjust);
 void EnforceMusicPausePref(void);

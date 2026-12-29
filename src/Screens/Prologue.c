@@ -348,6 +348,18 @@ static void ShowLeaderText(int step)							// 0-2: the numbers; 3: the title; 4:
 		}
 }
 
+static void FollowSong(void)									// the pictures go with what is heard, not with what is sent to the headphones
+{
+	float heard;
+	if (!GetSongTime(&heard))
+		return;													// (no music: the film goes on by itself)
+	float late = heard - gFilmClock;
+	if (fabsf(late) > .12f)
+		gFilmClock = heard;
+	else
+		gFilmClock += late * SDL_min(gFramesPerSecondFrac * 2.0f, 1.0f);		// (the song goes on in small steps)
+}
+
 static void SetIris(float t, float length)
 {
 	gIris = SDL_min(ClampFloat(t / IRIS_TIME, 0, 1), ClampFloat((length - t) / IRIS_TIME, 0, 1));
@@ -390,6 +402,7 @@ void DoPrologue(void)
 	gFilmClock = 0;
 	CalcFramesPerSecond();
 	CalcFramesPerSecond();
+	FollowSong();
 
 	while (gFilmClock < end && !out)
 	{
@@ -398,7 +411,7 @@ void DoPrologue(void)
 			int now = SDL_min((int) (gFilmClock / COUNT_TIME), 3);
 			if (now != step)
 				ShowLeaderText(step = now);
-			gIris = 1;
+			gIris = gFilmClock < 0 ? 0 : 1;						// (dark until the first sound)
 			if (now == 3)
 				SetIris(gFilmClock - 3 * COUNT_TIME, TITLE_TIME);
 		}
@@ -434,6 +447,7 @@ void DoPrologue(void)
 		float passed = (time - then) / 1.0e9f;
 		gFilmClock += passed > 1.0f ? 0 : passed;				// (a long pause: the game was put aside)
 		then = time;
+		FollowSong();
 	}
 	gIris = 0;
 	OGL_DrawScene(DrawObjects);

@@ -120,6 +120,8 @@ OSErr SndChannelStatus(SndChannelPtr chan, short theLength, SCStatusPtr theStatu
 
 	theStatus->scChannelPaused = state == cmixer::CM_STATE_PAUSED;
 	theStatus->scChannelBusy   = state != cmixer::CM_STATE_STOPPED;
+	if (theStatus->scChannelBusy)
+		theStatus->scCurrentTime = (UnsignedFixed) (source.GetPosition() * 65536.0);
 
 	return noErr;
 }
