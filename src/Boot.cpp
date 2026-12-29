@@ -89,7 +89,6 @@ static void Boot(int argc, char** argv)
 	const char* executablePath = argc > 0 ? argv[0] : NULL;
 	fs::path dataPath = FindGameData(executablePath);
 
-
 	// Load game prefs before starting
 	LoadPrefs();
 

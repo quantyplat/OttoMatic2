@@ -1576,8 +1576,6 @@ static void DoCredits(void)
 		{LEFT,	24,   .46f, &kHead, STR_CREDITS2_WITH_HELP},
 		{LEFT,	49,   .72f, &kName, STR_NULL, "Claude Code"},
 		{LEFT,	74,   .50f, &kNote, STR_CREDITS2_HELP_NOTE},
-		{LEFT,	110,  .46f, &kHead, STR_CREDITS2_WEBSITE},
-		{LEFT,	132,  .62f, &kTitle, STR_NULL, "quantyplat.github.io"},
 
 				/* THE GAME IT COMES FROM */
 
@@ -1597,9 +1595,12 @@ static void DoCredits(void)
 
 				/* BOTH */
 
-		{0,		160, .44f, &kNote, STR_CREDITS2_FROM_ORIGINAL},
-		{0,		180, .44f, &kNote, STR_TITLE_TRADEMARK},
-		{0,		200, .44f, &kNote, STR_CREDITS2_LICENSE},
+		{0,		140, .46f, &kHead, STR_CREDITS2_WEBSITE},
+		{0,		156, .46f, &kHead, STR_CREDITS2_WEBSITE_2},
+		{0,		175, .58f, &kTitle, STR_NULL, "quantyplat.github.io"},
+		{0,		198, .40f, &kNote, STR_CREDITS2_FROM_ORIGINAL},
+		{0,		212, .40f, &kNote, STR_TITLE_TRADEMARK},
+		{0,		226, .40f, &kNote, STR_CREDITS2_LICENSE},
 	};
 
 	PlayEffect(MyRandomLong() & 1 ? EFFECT_ACCENTDRONE1 : EFFECT_ACCENTDRONE2);
