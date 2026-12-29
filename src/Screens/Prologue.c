@@ -15,9 +15,10 @@ OGLPoint3D			gFilmStart;									// saucers are sent by the director, nobody die
 
 #define	IRIS_TIME			.35f
 #define	IRIS_RADIUS			480.0f
-#define	COUNT_TIME			.8f									// each number of the countdown
-#define	TITLE_TIME			3.6f
-#define	LEADER_TIME			(3 * COUNT_TIME + TITLE_TIME)
+#define	COUNT_TIME			1.0f								// each number of the countdown (record.py puts the clicks at the same moments)
+#define	LEADER_TIME			(3 * COUNT_TIME)
+#define	COUNT_Y				42.0f								// the numbers are under the title
+#define	COUNT_RADIUS		82.0f
 #define	NO_TEXT				STR_NULL
 #define	BAND_TOP			-204.0f								// the picture is between two black bands
 #define	BAND_BOTTOM			184.0f
@@ -256,7 +257,6 @@ static void DrawLeader(ObjNode* theNode)
 {
 	(void) theNode;
 	float t = gFilmClock, turn = fmodf(t, COUNT_TIME) / COUNT_TIME;
-	Boolean title = t > 3 * COUNT_TIME;
 
 	OGL_PushState();
 	SetInfobarSpriteState(true);
@@ -264,50 +264,30 @@ static void DrawLeader(ObjNode* theNode)
 	glEnable(GL_BLEND);
 	glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
 	glBegin(GL_QUADS);
-	if (title)
-		glColor4f(.10f, .07f, .06f, 1);
-	else
-		glColor4f(.24f, .20f, .16f, 1);
+	glColor4f(.13f, .10f, .08f, 1);
 	Box(-1500, -260, 1500, 260);
-	if (title)
-	{
-		glColor4f(.86f, .76f, .52f, .9f);
-		for (int i = 0; i < 2; i++)								// frame
-		{
-			float x = 286.0f - i * 9.0f, y = 176.0f - i * 9.0f, w = i ? 1.0f : 3.0f;
-			Box(-x, -y, x, -y + w);
-			Box(-x, y - w, x, y);
-			Box(-x, -y, -x + w, y);
-			Box(x - w, -y, x, y);
-		}
-	}
-	else
-	{
-		glColor4f(.80f, .72f, .55f, .6f);
-		Box(-1500, -.7f, 1500, .7f);
-		Box(-.7f, -260, .7f, 260);
-	}
+	glColor4f(.80f, .72f, .55f, .35f);
+	Box(-1500, COUNT_Y - .7f, -COUNT_RADIUS - 15.0f, COUNT_Y + .7f);
+	Box(COUNT_RADIUS + 15.0f, COUNT_Y - .7f, 1500, COUNT_Y + .7f);
 	glEnd();
-	if (!title)
+
+	glColor4f(.80f, .72f, .55f, .28f);							// the hand that goes round
+	glBegin(GL_TRIANGLE_FAN);
+	glVertex3f(0, COUNT_Y, 0);
+	for (int i = 0; i <= 48; i++)
+		glVertex3f(sinf(turn * PI2 * i / 48) * COUNT_RADIUS, COUNT_Y - cosf(turn * PI2 * i / 48) * COUNT_RADIUS, 0);
+	glEnd();
+	glColor4f(.80f, .72f, .55f, .8f);
+	for (int c = 0; c < 2; c++)
 	{
-		glColor4f(.80f, .72f, .55f, .22f);						// the hand that goes round
-		glBegin(GL_TRIANGLE_FAN);
-		glVertex3f(0, 0, 0);
-		for (int i = 0; i <= 48; i++)
-			glVertex3f(sinf(turn * PI2 * i / 48) * 900.0f, -cosf(turn * PI2 * i / 48) * 900.0f, 0);
-		glEnd();
-		glColor4f(.80f, .72f, .55f, .8f);
-		for (int c = 0; c < 2; c++)
+		glBegin(GL_TRIANGLE_STRIP);
+		for (int i = 0; i <= 72; i++)
 		{
-			glBegin(GL_TRIANGLE_STRIP);
-			for (int i = 0; i <= 72; i++)
-			{
-				float s = sinf(i * PI2 / 72), k = cosf(i * PI2 / 72), r = 128.0f + c * 18.0f;
-				glVertex3f(s * r, k * r, 0);
-				glVertex3f(s * (r + 3.0f), k * (r + 3.0f), 0);
-			}
-			glEnd();
+			float s = sinf(i * PI2 / 72), k = cosf(i * PI2 / 72), r = COUNT_RADIUS + c * 12.0f;
+			glVertex3f(s * r, COUNT_Y + k * r, 0);
+			glVertex3f(s * (r + 2.5f), COUNT_Y + k * (r + 2.5f), 0);
 		}
+		glEnd();
 	}
 	SetColor4f(1, 1, 1, 1);
 	OGL_PopState();
@@ -321,31 +301,31 @@ static void DrawScreen(ObjNode* theNode)
 		DrawMovie();
 }
 
-static void ShowLeaderText(int step)							// 0-2: the numbers; 3: the title; 4: nothing
+static void ShowLeaderText(int step)							// 0-2: the title and the numbers; 3: nothing
 {
 	static const char* kNumbers[3] = {"3", "2", "1"};
-	static const struct { LocStrID text; float y, scale; } kTitle[3] = {{STR_PROLOGUE_TITLE, -46, 2.7f}, {STR_PROLOGUE_SUBTITLE, 34, 1.05f}, {STR_PROLOGUE_SKIP, 146, .5f}};
-	static ObjNode* words[3];
+	static const struct { LocStrID text; float y, scale; } kTitle[3] = {{STR_PROLOGUE_TITLE, -150, 2.2f}, {STR_PROLOGUE_SUBTITLE, -92, 1.05f}, {STR_PROLOGUE_SKIP, 162, .5f}};
+	static ObjNode *number, *words[3];
 
-	for (int i = 0; i < 3; i++)
-	{
-		if (words[i] && step > 0)
-			DeleteObject(words[i]);
-		words[i] = nil;
-	}
-	if (step < 3)
-	{
-		NewObjectDefinitionType digit = { .coord = {0, -72, 0}, .scale = 7, .slot = SPRITE_SLOT + 1 };
-		words[0] = TextMesh_New(kNumbers[step], kTextMeshAlignCenter, &digit);
-		words[0]->ColorFilter = (OGLColorRGBA) {1, .90f, .66f, 1};
-	}
-	else if (step == 3)
+	if (step == 0)
 		for (int i = 0; i < 3; i++)
 		{
 			NewObjectDefinitionType line = { .coord = {0, kTitle[i].y, 0}, .scale = kTitle[i].scale, .slot = SPRITE_SLOT + 1 };
 			words[i] = TextMesh_New(Localize(kTitle[i].text), kTextMeshAlignCenter, &line);
 			words[i]->ColorFilter = (OGLColorRGBA) {1, .90f, .66f, i == 2 ? .7f : 1};
 		}
+	else
+		DeleteObject(number);
+
+	if (step < 3)
+	{
+		NewObjectDefinitionType digit = { .coord = {0, COUNT_Y - 45.0f, 0}, .scale = 4.2f, .slot = SPRITE_SLOT + 1 };
+		number = TextMesh_New(kNumbers[step], kTextMeshAlignCenter, &digit);
+		number->ColorFilter = (OGLColorRGBA) {1, .90f, .66f, 1};
+	}
+	else
+		for (int i = 0; i < 3; i++)
+			DeleteObject(words[i]);
 }
 
 static void FollowSong(void)									// the pictures go with what is heard, not with what is sent to the headphones
@@ -408,17 +388,15 @@ void DoPrologue(void)
 	{
 		if (gFilmClock < LEADER_TIME)
 		{
-			int now = SDL_min((int) (gFilmClock / COUNT_TIME), 3);
-			if (now != step)
-				ShowLeaderText(step = now);
+			int now = SDL_clamp((int) (gFilmClock / COUNT_TIME), 0, 2);
+			while (step < now)
+				ShowLeaderText(++step);
 			gIris = gFilmClock < 0 ? 0 : 1;						// (dark until the first sound)
-			if (now == 3)
-				SetIris(gFilmClock - 3 * COUNT_TIME, TITLE_TIME);
 		}
 		else
 		{
-			if (step != 4)
-				ShowLeaderText(step = 4);
+			while (step < 3)
+				ShowLeaderText(++step);
 			while (shot < 0 || gFilmClock >= start + kShots[shot].length)
 			{
 				if (shot >= 0)
