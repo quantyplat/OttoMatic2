@@ -15,7 +15,7 @@ in English, French and Italian.
 
 The Giant Brain has been defeated and the Earth is safe, but some of the humans abducted by the Brain Aliens never came home.
 Otto follows their trail to the laboratory planets Zaffira, Rubina, Smeralda, Ambra and Opale, where he finds out that the Giant
-Brain had a son, and that he wants revenge.
+Brain had a son.
 
 ## Ten levels
 
