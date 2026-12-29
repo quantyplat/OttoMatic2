@@ -2,7 +2,7 @@
 
 # Otto Matic 2
 
-<p align="center"><strong>By Quantum Platypus Games · <a href="https://quantyplat.github.io">quantyplat.github.io</a></strong></p>
+<p align="center"><strong><a href="https://quantyplat.github.io">quantyplat.github.io</a></strong></p>
 
 A free, fan-made sequel to **Otto Matic**, the 2001 game by Pangea Software: ten new levels for Windows and macOS,
 in English, French and Italian.
