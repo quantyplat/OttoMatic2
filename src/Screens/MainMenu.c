@@ -1576,6 +1576,8 @@ static void DoCredits(void)
 		{LEFT,	24,   .46f, &kHead, STR_CREDITS2_WITH_HELP},
 		{LEFT,	49,   .72f, &kName, STR_NULL, "Claude Code"},
 		{LEFT,	74,   .50f, &kNote, STR_CREDITS2_HELP_NOTE},
+		{LEFT,	110,  .46f, &kHead, STR_CREDITS2_WEBSITE},
+		{LEFT,	132,  .62f, &kTitle, STR_NULL, "quantyplat.github.io"},
 
 				/* THE GAME IT COMES FROM */
 

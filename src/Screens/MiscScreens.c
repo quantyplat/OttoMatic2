@@ -71,7 +71,7 @@ void DoLegalScreen(void)
 	static const struct { LocStrID text; const char* raw; float y, scale; OGLColorRGBA color; } kLines[] =
 	{
 		{STR_TITLE_BASED_ON, NULL,							134, .62f, {1, 1, 1, 1}},
-		{STR_NULL, "github.com/jorio/ottomatic",			162, .62f, {1, .80f, .36f, 1}},
+		{STR_NULL, "github.com/quantyplat/OttoMatic2",		162, .62f, {1, .80f, .36f, 1}},
 		{STR_TITLE_TRADEMARK, NULL,							210, .38f, {.75f, .85f, .92f, 1}},
 	};
 	for (int i = 0; i < (int) SDL_arraysize(kLines); i++)
