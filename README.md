@@ -3,7 +3,7 @@
 # Otto Matic 2
 
 A free, fan-made sequel to **Otto Matic**, the 2001 game by Pangea Software: ten new levels for Windows, macOS and Linux,
-in English, French and Italian.
+in English, French, German, Italian, Spanish and Swedish.
 
 ![Zaffira](docs/screenshot1.jpg)
 ![The dragon of Smeralda](docs/screenshot2.jpg)
