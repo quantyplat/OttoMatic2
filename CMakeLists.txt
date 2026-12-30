@@ -25,6 +25,8 @@ project(${GAME_TARGET}
 option(BUILD_SDL_FROM_SOURCE "Build SDL from source" OFF)
 option(SDL_STATIC "Static link SDL" OFF)
 
+option(MAC_APP_STORE "The version for the Mac App Store (see mac/appstore.command)" OFF)
+
 option(SANITIZE "Build with asan/ubsan" OFF)
 
 if(WIN32 OR APPLE)
@@ -287,6 +289,21 @@ set_target_properties(${GAME_TARGET} PROPERTIES
 	XCODE_ATTRIBUTE_OTHER_CODE_SIGN_FLAGS			"--options=runtime --timestamp"
 )
 
+if(MAC_APP_STORE)
+	target_compile_definitions(${GAME_TARGET} PRIVATE OTTO_MAC_APP_STORE)
+	set_target_properties(${GAME_TARGET} PROPERTIES
+		MACOSX_BUNDLE_GUI_IDENTIFIER					"io.github.quantyplat.ottomatic2"		# the same as on the iPhone: one page for both
+		XCODE_ATTRIBUTE_PRODUCT_BUNDLE_IDENTIFIER		"io.github.quantyplat.ottomatic2"
+		XCODE_ATTRIBUTE_CODE_SIGN_STYLE					"Automatic"
+		XCODE_ATTRIBUTE_DEVELOPMENT_TEAM				"${TEAM_ID}"
+		XCODE_ATTRIBUTE_CODE_SIGN_ENTITLEMENTS			"${CMAKE_SOURCE_DIR}/mac/AppStore.entitlements"
+		XCODE_ATTRIBUTE_SKIP_INSTALL					"NO"
+		XCODE_ATTRIBUTE_INSTALL_PATH					"/Applications"
+		XCODE_ATTRIBUTE_OTHER_CODE_SIGN_FLAGS			""
+		XCODE_GENERATE_SCHEME							TRUE
+	)
+endif()
+
 #------------------------------------------------------------------------------
 # POST-BUILD (COPY ASSETS, ETC.)
 #------------------------------------------------------------------------------
@@ -297,10 +314,14 @@ else()
 	set(GAME_DATA_TARGET_LOCATION "$<TARGET_FILE_DIR:${GAME_TARGET}>/Data")
 endif()
 
-add_custom_command(TARGET ${GAME_TARGET} POST_BUILD
-	COMMAND ${CMAKE_COMMAND} -E copy_directory "${GAME_DATADIR}" "${GAME_DATA_TARGET_LOCATION}")
+if(MAC_APP_STORE)
+	add_custom_command(TARGET ${GAME_TARGET} POST_BUILD COMMAND sh "${CMAKE_SOURCE_DIR}/mac/copy_data.sh")
+else()
+	add_custom_command(TARGET ${GAME_TARGET} POST_BUILD
+		COMMAND ${CMAKE_COMMAND} -E copy_directory "${GAME_DATADIR}" "${GAME_DATA_TARGET_LOCATION}")
+endif()
 
-if(APPLE)
+if(APPLE AND NOT MAC_APP_STORE)
 	set(INFO_PLIST "${GAME_DATA_TARGET_LOCATION}/../Info.plist")
 
 	add_custom_command(TARGET ${GAME_TARGET} POST_BUILD
