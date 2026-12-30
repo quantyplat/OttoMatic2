@@ -43,13 +43,15 @@ a filmed prologue that tells what happened in the first game. As always, rescue 
 
 ## Play
 
-Ready-to-play versions are in the **Releases** section of this page, when available. Download the file for your computer and unpack it.
+Ready-to-play versions are in the [**Releases**](https://github.com/quantyplat/OttoMatic2/releases/latest) section of this page. Download the file for your computer and unpack it.
 
 - **Windows** (10 or later, 64 bit): open `OttoMatic2.exe`. If SmartScreen stops it, choose *More info*, then *Run anyway*.
 - **macOS** (12 or later, Apple silicon and Intel): open `Otto Matic 2.app`. The app isn't notarized by Apple: the first time macOS
   refuses to open it, go to *System Settings → Privacy & Security* and choose *Open Anyway*.
 - **Linux** (64 bit Intel/AMD, Ubuntu 22.04 or newer and other systems of the same age): open `OttoMatic2`, or run `./OttoMatic2` in a
   terminal.
+
+A free version for **iOS and macOS** is also coming soon to the **App Store**.
 
 No release for your computer? Build the game: it takes a few minutes, and what it needs is in this repository (on Linux, a script downloads SDL).
 
