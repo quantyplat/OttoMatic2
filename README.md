@@ -110,6 +110,11 @@ Pushing a tag such as `v1.0.0` also publishes them as a release.
 
 The code still contains the logic of the levels of the first game, which the new ones build on. Their maps and models aren't included.
 
+## Contact
+
+Found a bug, have a suggestion, or just want to say something about the game? Write to me at
+[quantumplatypusgames@gmail.com](mailto:quantumplatypusgames@gmail.com).
+
 ## Credits and license
 
 - **Otto Matic 2**: Giambattista Albora, with the help of Claude to generate textures and code
