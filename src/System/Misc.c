@@ -235,7 +235,7 @@ long		createdDirID;
 
 			/* CHECK PREFERENCES FOLDER */
 
-	iErr = FindFolder(kOnSystemDisk,kPreferencesFolderType,kDontCreateFolder,			// locate the folder
+	iErr = FindFolder(kOnSystemDisk,kPreferencesFolderType,kCreateFolder,			// locate the folder
 					&gPrefsFolderVRefNum,&gPrefsFolderDirID);
 	if (iErr != noErr)
 		DoAlert("Warning: Cannot locate the Preferences folder.");

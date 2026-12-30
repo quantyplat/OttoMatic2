@@ -2,7 +2,7 @@
 
 # Otto Matic 2
 
-A free, fan-made sequel to **Otto Matic**, the 2001 game by Pangea Software: ten new levels for Windows and macOS,
+A free, fan-made sequel to **Otto Matic**, the 2001 game by Pangea Software: ten new levels for Windows, macOS and Linux,
 in English, French and Italian.
 
 ![Zaffira](docs/screenshot1.jpg)
@@ -43,19 +43,21 @@ a filmed prologue that tells what happened in the first game. As always, rescue 
 
 ## Play
 
-Ready-to-play versions are in the **Releases** section of this page, when available. Download the zip for your computer and unpack it.
+Ready-to-play versions are in the **Releases** section of this page, when available. Download the file for your computer and unpack it.
 
 - **Windows** (10 or later, 64 bit): open `OttoMatic2.exe`. If SmartScreen stops it, choose *More info*, then *Run anyway*.
 - **macOS** (12 or later, Apple silicon and Intel): open `Otto Matic 2.app`. The app isn't notarized by Apple: the first time macOS
   refuses to open it, go to *System Settings → Privacy & Security* and choose *Open Anyway*.
+- **Linux** (64 bit Intel/AMD, Ubuntu 22.04 or newer and other systems of the same age): open `OttoMatic2`, or run `./OttoMatic2` in a
+  terminal.
 
-No release for your computer? Build the game: it takes a few minutes, and everything it needs is in this repository.
+No release for your computer? Build the game: it takes a few minutes, and what it needs is in this repository (on Linux, a script downloads SDL).
 
 | | Keyboard | Mouse | Gamepad |
 |---|---|---|---|
 | Move | arrows or W A S D | | left stick |
 | Jump, and again in the air for the jump-jet | space | right button | A |
-| Shoot | Ctrl (Windows), Command (Mac) | left button | X |
+| Shoot | Ctrl (Windows, Linux), Command (Mac) | left button | X |
 | Punch, pick up | Alt / Option | middle button | B |
 | Change weapon | Shift | wheel | shoulder buttons |
 | Pause | Esc | | Start |
@@ -79,14 +81,20 @@ Download the code with **Code → Download ZIP**, or with `git clone`. Then:
 2. In the Terminal, go to the folder of the game and run `python3 build.py`
 3. The game is `build/Release/OttoMatic2.app`.
 
-`build.py --package` also writes a zip to share, in `dist`. Without Python:
+### Linux
+
+1. Install the compiler and the libraries that SDL needs. On Ubuntu and Debian: `sudo apt install $(cat packaging/linux-packages.txt)`
+2. Go to the folder of the game and run `python3 build.py`. The first time it also downloads the source of SDL.
+3. The game is `build/OttoMatic2`. Keep it together with `Data` and `libSDL3.so.0`.
+
+`build.py --package` also writes an archive to share, in `dist`. Without Python, on Windows and macOS:
 
     cmake -S . -B build            (on a Mac: cmake -G Xcode -S . -B build)
     cmake --build build --config Release
 
 ### On GitHub
 
-In a copy of this repository on GitHub, *Actions → Build → Run workflow* builds both versions, without installing anything.
+In a copy of this repository on GitHub, *Actions → Build → Run workflow* builds all three versions, without installing anything.
 Pushing a tag such as `v1.0.0` also publishes them as a release.
 
 ## What is where
@@ -95,7 +103,7 @@ Pushing a tag such as `v1.0.0` also publishes them as a release.
 |---|---|
 | `src` | source code (C and C++) |
 | `Data` | models, maps, pictures, music, sounds, texts (`Data/System/strings.csv`) and the opening film |
-| `extern` | libraries: [SDL 3](https://libsdl.org), ready to use for both systems, and [Pomme](https://github.com/jorio/Pomme) |
+| `extern` | libraries: [SDL 3](https://libsdl.org), ready to use for Windows and macOS, and [Pomme](https://github.com/jorio/Pomme) |
 | `packaging` | icons and other files for the finished program |
 
 The code still contains the logic of the levels of the first game, which the new ones build on. Their maps and models aren't included.

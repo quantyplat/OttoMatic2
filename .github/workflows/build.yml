@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest]
+        os: [windows-latest, macos-latest, ubuntu-22.04]      # an old Ubuntu: the game then runs on newer systems too
     runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:
@@ -22,11 +22,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y $(cat packaging/linux-packages.txt)
       - run: python build.py --package
       - uses: actions/upload-artifact@v4
         with:
           name: OttoMatic2-${{ matrix.os }}
-          path: dist/*.zip
+          path: dist/*
           compression-level: 0
           retention-days: 7
 
@@ -39,6 +43,6 @@ jobs:
         with:
           path: dist
           merge-multiple: true
-      - run: gh release create "$GITHUB_REF_NAME" dist/*.zip --repo "$GITHUB_REPOSITORY" --title "Otto Matic 2 $GITHUB_REF_NAME"
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "Otto Matic 2 $GITHUB_REF_NAME"
         env:
           GH_TOKEN: ${{ github.token }}

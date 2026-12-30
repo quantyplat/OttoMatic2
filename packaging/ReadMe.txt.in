@@ -7,4 +7,5 @@ Distributed under the CC BY-NC-SA 4.0 license (see License.txt): not for commerc
 Otto Matic is a trademark of Pangea Software, Inc. This game is not made or endorsed by Pangea Software.
 
 Mac: if macOS refuses to open the game, go to System Settings, Privacy & Security, and choose Open Anyway.
+Linux: open OttoMatic2. Keep it together with Data and libSDL3.so.0.
 Windows: if SmartScreen stops the game, choose More info, then Run anyway. Keep the exe together with Data and SDL3.dll.

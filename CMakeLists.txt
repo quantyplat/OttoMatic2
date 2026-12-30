@@ -98,6 +98,7 @@ endif()
 
 add_subdirectory(extern/Pomme)
 
+set(OpenGL_GL_PREFERENCE LEGACY)		# Linux: libGL, which every system has, and not libOpenGL
 find_package(OpenGL REQUIRED)
 
 #------------------------------------------------------------------------------
@@ -200,9 +201,19 @@ if(SANITIZE)
 	target_link_libraries(${GAME_TARGET} PRIVATE asan ubsan)
 endif()
 
-# Explicitly link math lib on Linux
+# Linux
 if(NOT APPLE AND NOT WIN32)
 	target_link_libraries(${GAME_TARGET} PRIVATE m)
+
+	# The C++ runtime goes inside the executable: it runs on more systems.
+	# Without -no-pie, some file managers take the game for a library and don't open it.
+	if(NOT SANITIZE)
+		target_link_options(${GAME_TARGET} PRIVATE -static-libstdc++ -static-libgcc -no-pie)
+	endif()
+	target_compile_options(${GAME_TARGET} PRIVATE -fno-strict-aliasing)
+
+	# SDL is next to the executable
+	set_target_properties(${GAME_TARGET} PROPERTIES BUILD_RPATH "$ORIGIN" INSTALL_RPATH "$ORIGIN" BUILD_WITH_INSTALL_RPATH TRUE)
 endif()
 
 # Link SDL
@@ -308,6 +319,12 @@ if(WIN32)
 	# Copy SDL3 DLLs to output folder on Windows for convenience
 	add_custom_command(TARGET ${GAME_TARGET} POST_BUILD
 		COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_RUNTIME_DLLS:${GAME_TARGET}> $<TARGET_FILE_DIR:${GAME_TARGET}>)
+endif()
+
+# Linux: SDL next to the executable, when it's built together with the game
+if(NOT APPLE AND NOT WIN32 AND BUILD_SDL_FROM_SOURCE AND NOT SDL_STATIC)
+	add_custom_command(TARGET ${GAME_TARGET} POST_BUILD
+		COMMAND ${CMAKE_COMMAND} -E copy $<TARGET_SONAME_FILE:SDL3::SDL3-shared> $<TARGET_FILE_DIR:${GAME_TARGET}>)
 endif()
 
 # Copy documentation to output folder

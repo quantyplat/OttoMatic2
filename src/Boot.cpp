@@ -45,6 +45,14 @@ tryAgain:
 
 		case 1:
 			dataPath = executablePath;
+#if __linux__
+			{
+				std::error_code error;						// the real place of the game, also when it's opened through a link
+				fs::path realPath = fs::read_symlink("/proc/self/exe", error);
+				if (!error)
+					dataPath = realPath;
+			}
+#endif
 			dataPath = dataPath.parent_path() / "Data";
 			break;
 
