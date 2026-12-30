@@ -2,8 +2,6 @@
 
 # Otto Matic 2
 
-<p align="center"><strong><a href="https://quantyplat.github.io">quantyplat.github.io</a></strong></p>
-
 A free, fan-made sequel to **Otto Matic**, the 2001 game by Pangea Software: ten new levels for Windows and macOS,
 in English, French and Italian.
 
@@ -116,3 +114,5 @@ weapons, scenes, graphics and logo. Music, sounds and part of the graphics and c
 Libraries keep their own licenses: SDL (zlib), Pomme (see `extern/Pomme`), PL_MPEG (MIT, `src/Headers/pl_mpeg.h`).
 
 Otto Matic is a trademark of Pangea Software, Inc. © 2001 Pangea Software, Inc. This is a fan project, not made or endorsed by Pangea Software.
+
+If you are curious about my other projects, have a look at [quantyplat.github.io](https://quantyplat.github.io).
